@@ -1,0 +1,6 @@
+{
+  "name": "استاد شهریار",
+  "description": "مجموعه اشعار فارسی و ترکی آذری، زندگی‌نامه، پخش صوتی هماهنگ با ابیات و دانلود آفلاین آثار استاد سید محمدحسین بهجت تبریزی (شهریار)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

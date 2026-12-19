@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">استاد شهریار</string>
+    <string name="app_subtitle">سید محمدحسین بهجت تبریزی</string>
+    <string name="poet_short_bio">شاعر بلندآوازه ایران‌زمین (۱۲۸۵–۱۳۶۷)، خالق غزل‌های ماندگار فارسی و منظومه بی‌بدیل «حیدربابایه سلام» به زبان ترکی آذری.</string>
+    <string name="notification_channel_name">پخش صوتی اشعار شهریار</string>
+    <string name="notification_channel_desc">کنترل پخش صدای اشعار در پس‌زمینه و صفحه قفل</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_poems">اشعار</string>
+    <string name="nav_favorites">علاقه‌ها</string>
+    <string name="nav_downloads">آفلاین</string>
+    <string name="nav_biography">زندگی‌نامه</string>
+    <string name="audio_notice_title">پخش صدای واقعی و دارای مجوز</string>
+    <string name="audio_notice_body">در این نسخه هیچ صدای مصنوعی یا شبیه‌سازی‌شده‌ای به‌عنوان صدای استاد شهریار قرار داده نشده است. می‌توانید فایل صوتی واقعی هر شعر را از حافظه دستگاه وارد کنید یا نشانی مستقیم فایل صوتی را ثبت نمایید و زمان‌بندی ابیات را دقیق تنظیم کنید.</string>
+    <string name="search_hint">جست‌وجو در عنوان، ابیات فارسی و ترکی...</string>
+    <string name="empty_favorites_title">هنوز موردی ذخیره نشده است</string>
+    <string name="empty_favorites_desc">با لمس آیکون قلب کنار هر شعر یا بیت، آن را در دفتر علاقه‌مندی‌های خود نگهداری کنید.</string>
+    <string name="empty_downloads_title">فایل صوتی آفلاین موجود نیست</string>
+    <string name="empty_downloads_desc">برای شنیدن اشعار بدون اینترنت، فایل صوتی واقعی را از دستگاه وارد کنید یا از نشانی مستقیم دانلود نمایید.</string>
+    <string name="error_no_audio">برای این شعر هنوز فایل صوتی ثبت نشده است. متن شعر آماده مطالعه است و می‌توانید فایل صوتی را از دکمه افزودن صوت متصل کنید.</string>
+</resources>
